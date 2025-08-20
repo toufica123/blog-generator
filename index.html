@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube → Blog Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fa-brands fa-youtube"></i> YouTube → Blog Generator</h1>
+
+    <div class="input-card glass">
+      <input type="text" id="youtubeUrl" placeholder="Paste YouTube URL here...">
+      <button id="generateBtn"><i class="fa-solid fa-pen-nib"></i> Generate</button>
+    </div>
+
+    <div class="section glass">
+      <h2><i class="fa-solid fa-book-open"></i> Generated Blog</h2>
+      <div id="blogOutput" class="output"></div>
+    </div>
+
+    <div class="section glass">
+      <h2><i class="fa-solid fa-folder-open"></i> Saved Blogs</h2>
+      <ul id="savedBlogs"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
